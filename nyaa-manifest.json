@@ -13,7 +13,7 @@
     "languages": ["US", "JP"],
     "url": "aHR0cHM6Ly9ueWFhLnNp",
     "icon": "https://nyaa.si/favicon.ico",
-    "code": "https://raw.githubusercontent.com/USERNAME/REPO/main/nyaa-si.js",
+    "code": "https://raw.githubusercontent.com/jawadprogamer-sketch/Anime-Torrent-New/main/nyaa-si.js",
     "options": {
       "category": {
         "type": "string",
