@@ -13,21 +13,17 @@
     "languages": ["US", "JP"],
     "url": "aHR0cHM6Ly9ueWFhLnNp",
     "icon": "https://nyaa.si/favicon.ico",
+    "code": "https://raw.githubusercontent.com/USERNAME/REPO/main/nyaa-si.js",
     "options": {
       "category": {
         "type": "string",
-        "description": "Default category filter (1_2 for anime eng, 1_3 for anime raw, leave empty for all)",
+        "description": "Kategori (1_2=Anime Eng, 1_3=Raw, kosong=Semua)",
         "default": "1_2"
       },
       "filter": {
         "type": "string",
-        "description": "Filter type (0=no filter, 1=no remakes, 2=trusted only)",
+        "description": "Filter (0=Tanpa, 1=Tanpa Remake, 2=Trusted Only)",
         "default": "0"
-      },
-      "exclude_batches": {
-        "type": "boolean",
-        "description": "Exclude batch releases from results",
-        "default": false
       }
     }
   }
